@@ -120,7 +120,7 @@ your-project/
 │   └── {package_name}/      # メインのPythonパッケージ
 │       └── __init__.py
 ├── tests/
-│   └── test_example.py      # サンプルテストファイル
+│   └── test_hello.py      # サンプルテストファイル
 ├── .gitignore
 ├── .pre-commit-config.yaml  # pre-commitフックの設定
 ├── .copier-answers.yml      # Copierが使用するファイル (削除しないでください)
