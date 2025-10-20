@@ -29,7 +29,7 @@
 次のコマンドを実行すると、対話型のプロンプトが開始されます。your-project-name の部分を、作成したいプロジェクトのフォルダ名に置き換えてください。
 
 ```bash
-uvx copier copy gh:analytics-jp/claude-code-python-template your-project-name
+uvx copier copy --trust gh:analytics-jp/claude-code-python-template your-project-name
 ```
 
 対話型のプロンプトに従ってプロジェクトを設定します:
