@@ -26,7 +26,7 @@
     - 変数名、関数名、メソッド名: snake_case (例: `my_variable`, `my_function`)
     - クラス名: PascalCase (例: `MyClass`)
     - 定数名: UPPER_SNAKE_CASE (例: `MY_CONSTANT`)
-    - クラス名・関数名・定数名には、一般的すぎて理解の妨げとなる単語は使用しない　(例: `compute`の代わりに、`estimate_temperature`を使用してください)。
+    - クラス名・関数名・定数名には、一般的すぎて理解の妨げとなる単語は使用しない　(例: `compute`の代わりに、`estimate_temperature`を使用する)。
 
 4.  Git
     - コミットメッセージはConventional Commitsスタイルに従ってください。
