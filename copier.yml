@@ -1,5 +1,9 @@
 _templates_suffix: ""
 _subdirectory: template
+_tasks:
+  - "git init"
+  - "uv sync"
+  - "uv run pre-commit install"
 
 project_name:
   type: str
