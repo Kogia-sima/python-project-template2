@@ -8,7 +8,7 @@
 
 - 🚀 **モダンなPython**: Python 3.10-3.13 をサポート
 - 📦 **uv パッケージマネージャー**: [uv](https://github.com/astral-sh/uv) による高速で信頼性の高いパッケージ管理
-- 📦 **Devcontainer サポート**: 一貫した開発環境のための VS Code devcontainer
+- 🐋 **Devcontainer サポート**: 一貫した開発環境のための VS Code devcontainer
 - ✨ **AIエージェントのサポート**: Claude Codeにプロジェクトのコンテキストを正確に伝えるための CLAUDE.md を同梱
 - 📝 **型ヒント**: モダンなPythonの機能による完全な型アノテーションサポート
 - 🔍 **コード品質**: 設定済みのRuffによるリンティングとフォーマット
@@ -104,7 +104,7 @@ your-project/
 │   └── {package_name}/      # メインのPythonパッケージ
 │       └── __init__.py
 ├── tests/
-│   └── test_hello.py      # サンプルテストファイル
+│   └── test_hello.py        # サンプルテストファイル
 ├── .gitignore
 ├── .pre-commit-config.yaml  # pre-commitフックの設定
 ├── .copier-answers.yml      # Copierが使用するファイル (削除しないでください)
