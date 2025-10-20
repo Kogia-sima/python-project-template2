@@ -2,46 +2,29 @@
 
 {{description}}
 
-## Development Setup
+## 開発セットアップ
 
-After generating your project:
+プロジェクトを生成した後：
 
 ```bash
 cd your-project-name
 
-# Install dependencies
+# 依存関係をインストール
 uv sync
 
-# Install pre-commit hooks
+# pre-commitフックをインストール
 uv run pre-commit install
 
-# Run tests
+# テストを実行
 uv run pytest
 
-# Run formatting and linting (automatically runs on commit)
+# フォーマットとリンティングを実行（コミット時に自動的に実行されます）
 uv run ruff format .
 uv run ruff check .
-# Auto Fix
+# 自動修正
 uv run ruff check . --fix
-```
-
-### Docker Development
-
-The template includes a complete Docker setup:
-
-```bash
-# create uv.lock file
-uv sync
-
-# use the provided scripts
-./docker/build.sh
-./docker/run.sh # or./docker/run.sh (Command)
-
-# Build and run with Docker Compose
-docker compose build
-docker compose up
 ```
 
 ### VS Code Devcontainer
 
-Open the project in VS Code and use the "Reopen in Container" command for a fully configured development environment.
+プロジェクトをVS Codeで開き、「Reopen in Container」コマンドを使用すると、完全に設定済みの開発環境が利用できます。

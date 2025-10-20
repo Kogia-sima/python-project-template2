@@ -25,49 +25,49 @@ exclude = [".git", ".ruff_cache", ".venv", ".vscode"]
 [tool.ruff.lint]
 preview = true
 select = [
-    "ANN", # type annotation
+    "ANN", # 型アノテーション
     "B",   # flake8-bugbear
     "D",   # pydocstyle
-    "E",   # pycodestyle errors
+    "E",   # pycodestyle エラー
     "F",   # pyflakes
     "I",   # isort
-    "PTH", # use `pathlib.Path` instead of `os.path`
-    "RUF", # ruff specific rules
+    "PTH", # `os.path`の代わりに`pathlib.Path`を使用
+    "RUF", # ruff固有のルール
     "SIM", # flake8-simplify
     "UP",  # pyupgrade
-    "W",   # pycodestyle warnings
+    "W",   # pycodestyle 警告
 ]
 ignore = [
-    "ANN401", # Checks that function arguments are annotated with a more specific type than Any.
-    "B007",   # Unused loop variable
-    "B008",   # Function call in default argument
-    "B905",   # `zip()` without `strict=True`
-    "COM812", # Missing trailing comma
-    "COM819", # Trailing comma prohibited
-    "D1",     # Missing docstring in public module, class, function, or method
-    "D203",   # One blank line required before class docstring (ignored because D211 is prioritized in pydocstyle convention 'google')
-    "D205",   # 1 blank line required between summary line and description
-    "D212",   # Multi-line docstring summary should start at the first line
-    "D213",   # Multi-line docstring summary should start at the second line
-    "D400",   # First line of docstring should end with a period
-    "D415",   # First line of docstring should end with punctuation (period, question mark, or exclamation point)
-    "E114",   # Indentation is not a multiple of four (comment)
-    "G004",   # Logging statement uses f-string
-    "ISC001", # Implicit string concatenation on a single line
-    "ISC002", # Implicit string concatenation on multiple lines
-    "PTH123", # `open()` should be replaced by `Path.open()`
-    "Q000",   # Single quotes found when double quotes are preferred
-    "Q001",   # Single quotes found when double quotes are preferred for multi-line strings
-    "Q002",   # Single quotes found when double quotes are preferred for docstrings
-    "RUF002", # Checks for ambiguous Unicode characters in docstrings.
-    "RUF003", # Checks for ambiguous Unicode characters in comments.
-    "SIM105", # try-except-pass blocks that can be replaced with the contextlib.suppress context manager.
-    "SIM108", # Use ternary operator instead of `if`-`else`-block
-    "SIM116", # Use a dictionary instead of consecutive `if` statements
+    "ANN401", # 関数の引数がAnyよりも具体的な型で注釈されているかをチェック
+    "B007",   # 未使用のループ変数
+    "B008",   # デフォルト引数での関数呼び出し
+    "B905",   # `strict=True`なしの`zip()`
+    "COM812", # 末尾のカンマが不足
+    "COM819", # 末尾のカンマが禁止
+    "D1",     # パブリックモジュール、クラス、関数、メソッドでdocstringが不足
+    "D203",   # クラスのdocstringの前に1行の空行が必要（pydocstyleの'google'規約でD211が優先されるため無視）
+    "D205",   # 要約行と説明の間に1行の空行が必要
+    "D212",   # 複数行のdocstringの要約は最初の行から始める必要がある
+    "D213",   # 複数行のdocstringの要約は2行目から始める必要がある
+    "D400",   # docstringの最初の行はピリオドで終わる必要がある
+    "D415",   # docstringの最初の行は句読点（ピリオド、疑問符、感嘆符）で終わる必要がある
+    "E114",   # インデントが4の倍数でない（コメント）
+    "G004",   # ログ文でf-stringを使用
+    "ISC001", # 単一行での暗黙的な文字列連結
+    "ISC002", # 複数行での暗黙的な文字列連結
+    "PTH123", # `open()`は`Path.open()`に置き換える必要がある
+    "Q000",   # ダブルクォートが推奨される場合にシングルクォートが見つかった
+    "Q001",   # 複数行文字列でダブルクォートが推奨される場合にシングルクォートが見つかった
+    "Q002",   # docstringでダブルクォートが推奨される場合にシングルクォートが見つかった
+    "RUF002", # docstring内の曖昧なUnicode文字をチェック
+    "RUF003", # コメント内の曖昧なUnicode文字をチェック
+    "SIM105", # contextlib.suppressコンテキストマネージャーで置き換えられるtry-except-passブロック
+    "SIM108", # `if`-`else`ブロックの代わりに三項演算子を使用
+    "SIM116", # 連続した`if`文の代わりに辞書を使用
 ]
 unfixable = [
-    "F401", # unused import
-    "F841", # unused variable
+    "F401", # 未使用のimport
+    "F841", # 未使用の変数
 ]
 
 [tool.ruff.lint.per-file-ignores]
