@@ -369,7 +369,7 @@ model: "sonnet"
 ```bash
 # メインClaudeがコンテキストに応じて自動的に使用
 # または明示的に呼び出し
-@code-reviewer Pull Request 123をレビューして
+code-reviewerを使用してPull Request 123をレビューして
 ```
 
 ### 2. Model Context Protocol (MCP)
@@ -409,7 +409,7 @@ model: "sonnet"
 
 ```text
 # デバッグ情報を表示して起動
-claude --mcp-debug
+claude --debug
 
 # MCPツールの使用
 GitHubのissue #123を確認して修正してください
