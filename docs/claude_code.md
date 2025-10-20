@@ -86,7 +86,7 @@ claude
 | `Ctrl+C` | Claudeの実行を中断 |
 | `Esc` | 現在の応答を中断 |
 | `Enter` | メッセージ送信 |
-| `Shift+Enter` | 改行 |
+| `Ctrl+Enter` | 改行 |
 | `↑/↓` | コマンド履歴 |
 
 ### ファイル・ディレクトリ参照
