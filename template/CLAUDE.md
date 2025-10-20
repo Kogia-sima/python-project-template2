@@ -33,13 +33,6 @@
 
 ## コードのフォーマットとリンティング
 
-1.  Ruff
-    - フォーマット: `uv run --frozen ruff format .`
-    - チェック: `uv run --frozen ruff check .`
-    - 修正: `uv run --frozen ruff check . --fix`
-2. pyright
-    - 型チェック: `uv run --frozen pyright`
-3.  Pre-commit
-    - 設定ファイル: `.pre-commit-config.yaml`
-    - 実行タイミング: git commit時
-    - ツール: Ruff (Python)
+- `git commit`時にRuffによるコードのフォーマットとリンティングが自動実行されます。
+- Ruffのコマンドは手動で実行しないでください。
+- `git commit`が失敗した場合、Ruffの指摘に従ってコードを修正し、再度コミットしてください。
