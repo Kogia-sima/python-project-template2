@@ -38,6 +38,7 @@ select = [
     "I",   # isort
     "PTH", # `os.path`の代わりに`pathlib.Path`を使用
     "RUF", # ruff固有のルール
+    "S",   # bandit
     "SIM", # flake8-simplify
     "UP",  # pyupgrade
     "W",   # pycodestyle 警告
@@ -66,6 +67,8 @@ ignore = [
     "Q002",   # docstringでダブルクォートが推奨される場合にシングルクォートが見つかった
     "RUF002", # docstring内の曖昧なUnicode文字をチェック
     "RUF003", # コメント内の曖昧なUnicode文字をチェック
+    "S403",   # pickleモジュールの利用禁止
+    "S404",   # subprocessモジュールの利用禁止
     "SIM105", # contextlib.suppressコンテキストマネージャーで置き換えられるtry-except-passブロック
     "SIM108", # `if`-`else`ブロックの代わりに三項演算子を使用
     "SIM116", # 連続した`if`文の代わりに辞書を使用
