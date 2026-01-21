@@ -76,15 +76,27 @@ ignore = [
     "SIM116", # 連続した`if`文の代わりに辞書を使用
 ]
 unfixable = [
-    "F401", # 未使用のimport
-    "F841", # 未使用の変数
+    "F401",   # 未使用のimport
+    "F841",   # 未使用の変数
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"__init__.py" = ["F401"]
+"__init__.py" = [
+    "D104",   # 公開パッケージにdocstringが記載されていない
+    "EXE002", # 実行可能ファイルにShebangが記載されていない
+    "F401",   # 未使用のimport
+]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
+
+[tool.ruff.format]
+# Like Black, use double quotes for strings.
+quote-style = "double"
+# Like Black, indent with spaces, rather than tabs.
+indent-style = "space"
+# Like Black, automatically detect the appropriate line ending.
+line-ending = "auto"
 
 [tool.pyright]
 pythonVersion = "{{python_version}}"
