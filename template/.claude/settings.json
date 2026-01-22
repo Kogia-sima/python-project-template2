@@ -47,5 +47,18 @@
       "Bash(format c:)",
       "Bash(format /)"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ./.claude/hooks/format_code.py"
+          }
+        ]
+      }
+    ]
   }
 }
