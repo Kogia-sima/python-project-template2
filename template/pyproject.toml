@@ -27,7 +27,7 @@ dev = [
 [tool.ruff]
 line-length = 100
 target-version = "py{{python_version | replace('.', '')}}"
-exclude = [".git", ".ruff_cache", ".venv", ".vscode"]
+extend-exclude = [".git", ".venv", ".ruff_cache", ".vscode", "__pycache__", "build", "dist", "scripts", ".claude"]
 
 [tool.ruff.lint]
 preview = true
@@ -38,6 +38,7 @@ select = [
     "E",   # pycodestyle エラー
     "F",   # pyflakes
     "I",   # isort
+    "INP", # __init__.pyの追加
     "PTH", # `os.path`の代わりに`pathlib.Path`を使用
     "RUF", # ruff固有のルール
     "S",   # bandit
@@ -67,10 +68,14 @@ ignore = [
     "Q000",   # ダブルクォートが推奨される場合にシングルクォートが見つかった
     "Q001",   # 複数行文字列でダブルクォートが推奨される場合にシングルクォートが見つかった
     "Q002",   # docstringでダブルクォートが推奨される場合にシングルクォートが見つかった
+    "Q003",   # 二重引用符内における二重引用符のエスケープの使用
+    "RUF001", # 全角記号の使用
     "RUF002", # docstring内の曖昧なUnicode文字をチェック
     "RUF003", # コメント内の曖昧なUnicode文字をチェック
+    "RUF100", # 未使用のnoqaディレクティブ
     "S403",   # pickleモジュールの利用禁止
     "S404",   # subprocessモジュールの利用禁止
+    "S607",   # フルパスを指定しないコマンドの実行禁止
     "SIM105", # contextlib.suppressコンテキストマネージャーで置き換えられるtry-except-passブロック
     "SIM108", # `if`-`else`ブロックの代わりに三項演算子を使用
     "SIM116", # 連続した`if`文の代わりに辞書を使用
@@ -85,6 +90,11 @@ unfixable = [
     "D104",   # 公開パッケージにdocstringが記載されていない
     "EXE002", # 実行可能ファイルにShebangが記載されていない
     "F401",   # 未使用のimport
+]
+"tests/*.py" = [
+    "ANN001", # 引数の型アノテーションが不足
+    "B011",   # assert Falseの使用
+    "S101",   # assertの使用
 ]
 
 [tool.ruff.lint.pydocstyle]
