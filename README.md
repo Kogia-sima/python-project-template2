@@ -95,11 +95,18 @@ uv run ruff format .
 
 ```text
 your-project/
+├── .claude/
+│   ├── hooks/               # Claude CodeのHooksスクリプト
+│   └── settings.json        # Claude Codeの設定 (許可/拒否ルールなど)
 ├── .devcontainer/
 │   └── devcontainer.json    # Devcontainer設定（自動インストールなど）
 ├── .github/
-│   └── workflows/
-│       └── ci.yml           # GitHub Actions ワークフロー (Ruff, Pytest)
+│   ├── workflows/
+│   │   └── ci.yml           # GitHub Actions ワークフロー (Ruff, Pytest)
+│   └── dependabot.yml       # Dependabotの設定
+├── .vscode/
+│   ├── extensions.json      # VS Codeのおすすめプラグイン一覧
+│   └── settings.json        # VS Codeの設定 (自動フォーマットなど)
 ├── src/
 │   └── {package_name}/      # メインのPythonパッケージ
 │       └── __init__.py
@@ -109,6 +116,7 @@ your-project/
 ├── .pre-commit-config.yaml  # pre-commitフックの設定
 ├── .copier-answers.yml      # Copierが使用するファイル (削除しないでください)
 ├── CLAUDE.md                # AIに提供するプロジェクトのコンテキスト
-├── pyproject.toml           # プロジェクト設定と依存関係 (uv, Ruff, Pytest)
-└── README.md                # あなたが編集するプロジェクトのREADME
+├── README.md                # プロジェクトのREADME
+├── main.py                  # プログラムのエントリーポイント
+└── pyproject.toml           # プロジェクト設定と依存関係 (uv, Ruff, Pyright, Pytest)
 ```
