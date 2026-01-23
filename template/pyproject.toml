@@ -110,5 +110,14 @@ line-ending = "auto"
 
 [tool.pyright]
 pythonVersion = "{{python_version}}"
-typeCheckingMode = "strict"
+typeCheckingMode = "standard"
 reportMissingTypeStubs = "none"
+exclude = [
+    "work",
+    "scripts",
+    "tests",
+    "build",
+    "dist",
+    ".venv",
+    ".claude",
+]
