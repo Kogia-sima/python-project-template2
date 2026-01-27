@@ -32,19 +32,29 @@ extend-exclude = [".git", ".venv", ".ruff_cache", ".vscode", "__pycache__", "bui
 [tool.ruff.lint]
 preview = true
 select = [
-    "ANN", # 型アノテーション
-    "B",   # flake8-bugbear
-    "D",   # pydocstyle
-    "E",   # pycodestyle エラー
-    "F",   # pyflakes
-    "I",   # isort
-    "INP", # __init__.pyの追加
-    "PTH", # `os.path`の代わりに`pathlib.Path`を使用
-    "RUF", # ruff固有のルール
-    "S",   # bandit
-    "SIM", # flake8-simplify
-    "UP",  # pyupgrade
-    "W",   # pycodestyle 警告
+    "A",    # flake8-builtins
+    "AIR",  # Airflow
+    "ANN",  # 型アノテーション
+    "B",    # flake8-bugbear
+    "C90",  # 関数の複雑度の制限
+    "D",    # pydocstyle
+    "DJ",   # flake8-django
+    "E",    # pycodestyle エラー
+    "F",    # pyflakes
+    "FAST", # FastAPI
+    "I",    # isort
+    "INP",  # __init__.pyの追加
+    "LOG",  # flake8-logging
+    "NPY",  # NumPy-specfic rules
+    "PD",   # pandas-vet
+    "PLE",  # Pylint Errors
+    "PT",   # flake8-pytest-style
+    "PTH",  # `os.path`の代わりに`pathlib.Path`を使用
+    "RUF",  # ruff固有のルール
+    "S",    # bandit
+    "SIM",  # flake8-simplify
+    "UP",   # pyupgrade
+    "W",    # pycodestyle 警告
 ]
 ignore = [
     "ANN401", # 関数の引数がAnyよりも具体的な型で注釈されているかをチェック
@@ -99,6 +109,9 @@ unfixable = [
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
+
+[tool.ruff.lint.mccabe]
+max-complexity = 20
 
 [tool.ruff.format]
 # Like Black, use double quotes for strings.
