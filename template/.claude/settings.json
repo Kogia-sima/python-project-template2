@@ -45,7 +45,13 @@
       "Bash(systemctl halt)",
       "Bash(crontab -r)",
       "Bash(format c:)",
-      "Bash(format /)"
+      "Bash(format /)",
+      "Read(./.env)",
+      "Read(./.env.local)",
+      "Read(**/*.crt)",
+      "Read(**/*.pem)",
+      "Read(**/*.cer)",
+      "Read(**/*.key)"
     ]
   },
   "hooks": {
