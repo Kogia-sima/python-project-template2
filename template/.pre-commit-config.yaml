@@ -15,13 +15,13 @@ repos:
     # Ruff version.
     rev: v0.14.14
     hooks:
-      # Run the linter.
+    # Run the linter.
     -   id: ruff-check
         args: [--fix]
-      # Run the formatter.
+    # Run the formatter.
     -   id: ruff-format
 
-  - repo: https://github.com/gitleaks/gitleaks
+-   repo: https://github.com/gitleaks/gitleaks
     rev: v8.24.2
     hooks:
-      - id: gitleaks
+    -   id: gitleaks
