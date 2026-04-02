@@ -126,6 +126,9 @@ pythonVersion = "{{python_version}}"
 typeCheckingMode = "standard"
 reportMissingTypeStubs = "none"
 exclude = [
+    "**/node_modules",
+    "**/__pycache__",
+    "**/.*",
     "work",
     "scripts",
     "tests",
