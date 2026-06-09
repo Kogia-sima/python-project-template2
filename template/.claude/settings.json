@@ -53,18 +53,5 @@
       "Read(**/*.cer)",
       "Read(**/*.key)"
     ]
-  },
-  "hooks": {
-    "PostToolUse": [
-      {
-        "matcher": "Write|Edit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "python ./.claude/hooks/format_code.py"
-          }
-        ]
-      }
-    ]
   }
 }
